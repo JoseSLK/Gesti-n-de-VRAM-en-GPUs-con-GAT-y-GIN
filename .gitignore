@@ -1,0 +1,12 @@
+# Informe del taller (se entrega aparte)
+index.tex
+figuras/
+
+# Laboratorios del curso (no son de nuestra autoría)
+Lab*.ipynb
+
+# Notas internas
+context.md
+
+__pycache__/
+.ipynb_checkpoints/
